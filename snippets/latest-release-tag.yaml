@@ -1,0 +1,6 @@
+name: Latest release tag
+text: gh release view --json tagName --jq .tagName
+tags: [git, github, release]
+translations:
+  de:
+    name: Neuester Release-Tag

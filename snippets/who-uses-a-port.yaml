@@ -1,0 +1,14 @@
+name: Who uses this port
+text: lsof -nP -iTCP:{{port}} -sTCP:LISTEN
+tags: [network]
+os: [linux, macos]
+variables:
+  port:
+    comment: Programs of other users show only with sudo
+    default: "8080"
+translations:
+  de:
+    name: Wer nutzt diesen Port
+    variables:
+      port:
+        comment: Programme anderer Benutzer zeigt es nur mit sudo

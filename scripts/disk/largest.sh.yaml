@@ -1,0 +1,14 @@
+name: Largest folders
+args: "{{folder}}"
+tags: [disk]
+os: [linux, macos]
+variables:
+  folder:
+    comment: Where to start
+    default: .
+translations:
+  de:
+    name: Größte Ordner
+    variables:
+      folder:
+        comment: Wo die Suche beginnt

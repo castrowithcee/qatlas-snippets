@@ -1,0 +1,14 @@
+name: Write a handover
+kind: text
+text: |
+  Write a handover for a new session that knows nothing about this one.
+  Name the goal, what is done and checked, what is open, the decisions with their reasons and the files that matter.
+  Leave out everything the next session can read in the code.
+tags: [agent]
+translations:
+  de:
+    name: Übergabe schreiben
+    text: |
+      Schreibe eine Übergabe für eine neue Session, die von dieser nichts weiß.
+      Nenne das Ziel, was erledigt und geprüft ist, was offen ist, die Entscheidungen mit ihrem Grund und die wichtigen Dateien.
+      Lass weg, was die nächste Session im Code lesen kann.

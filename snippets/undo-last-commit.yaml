@@ -1,0 +1,7 @@
+name: Undo last commit, keep the changes
+text: git reset --soft HEAD~1
+tags: [git]
+confirm: true
+translations:
+  de:
+    name: Letzten Commit zurücknehmen, Änderungen behalten
