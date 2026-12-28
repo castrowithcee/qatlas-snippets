@@ -24,7 +24,9 @@ What lands on `main` reaches everyone who has turned this source on.
 
 - Changes land only through a pull request.
 - A command that deletes, overwrites or changes history has `confirm: true`.
-- No snippet downloads code and runs it, and none hides what it does.
+- No snippet downloads code and runs it, and none hides what it does. The one exception are the official installers of the
+  Qatlas tools, only from the release address of the tool and always with `confirm: true`. Reason: they check the signature
+  and the checksum of a release before they install anything.
 - A value a person types stays one argument. In a script, quote every parameter.
 
 ## Languages
